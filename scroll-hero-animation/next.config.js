@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'export',
+  // Removed 'output: export' for Vercel deployment
+  // Use standard Next.js build for Vercel
   images: {
     unoptimized: true,
   },
